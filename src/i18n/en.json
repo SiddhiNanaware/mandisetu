@@ -1,0 +1,290 @@
+{
+  "brand": {
+    "name": "MANDISETU",
+    "tagline": "Right Market. Fair Price. Stronger Farmers.",
+    "demoBadge": "DEMO PROTOTYPE",
+    "demoData": "DEMO DATA"
+  },
+  "nav": {
+    "home": "Home",
+    "marketPrices": "Market Prices",
+    "compare": "Compare Markets",
+    "smartAdvisor": "Smart Advisor",
+    "krishiMitra": "Krishi Mitra",
+    "collectiveSelling": "Collective Selling",
+    "buyers": "Buyers",
+    "orders": "Orders",
+    "dashboard": "Dashboard",
+    "about": "About",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "notifications": "Notifications"
+  },
+  "hero": {
+    "eyebrow": "AI-Ready AgriTech Market Intelligence • Prototype",
+    "headline": "Sell Smarter. Earn Better. Grow Together.",
+    "subtitle": "Compare mandi prices after transport and handling expenses, pool harvests through FPO Collective Sauda, connect with buyers transparently, and get guided selling advice in English, मराठी, and हिंदी.",
+    "primaryCta": "Explore Market Prices",
+    "secondaryCta": "Join Collective Selling",
+    "voiceCta": "Ask Krishi Mitra",
+    "previewTitle": "Sample Net Realization Preview",
+    "previewNote": "Sample calculation using demo data (20 qtl Onion, Pune cluster). Not live mandi feed."
+  },
+  "landing": {
+    "problemEyebrow": "Why Farmers Lose Value Today",
+    "problemTitle": "High mandi rates do not always mean higher take-home earnings",
+    "problemSubtitle": "Hidden transport costs, lack of grade transparency, fragmented small lots, and delayed information reduce farmer realization.",
+    "featuresEyebrow": "Core Platform Capabilities",
+    "featuresTitle": "Built for clarity, collective bargaining, and transparent calculations",
+    "howTitle": "How MANDISETU Works in 4 Simple Steps",
+    "step1Title": "1. Check Market Prices",
+    "step1Desc": "Filter commodity rates by state, district, variety, grade, and unit.",
+    "step2Title": "2. Compare Net Earnings",
+    "step2Desc": "Subtract transport, handling, and mandi fees using deterministic math.",
+    "step3Title": "3. Pool or Connect",
+    "step3Desc": "Join an FPO Collective Sauda lot or invite transparent buyer bids.",
+    "step4Title": "4. Track Delivery",
+    "step4Desc": "Follow every stage from bid acceptance to dispatch and recorded receipt.",
+    "rolesTitle": "Designed for the Entire Agricultural Value Chain",
+    "farmerBenefitTitle": "For Farmers",
+    "farmerBenefitPoints": [
+      "See actual net realization after freight & handling expenses",
+      "Ask questions in Marathi, Hindi, or English",
+      "Pool smaller harvests to unlock bulk buyer rates"
+    ],
+    "fpoBenefitTitle": "For FPOs",
+    "fpoBenefitPoints": [
+      "Aggregate farmer produce into grade-sorted collective lots",
+      "Compare buyer bids side-by-side transparently",
+      "Track member-wise contributions and estimated payout splits"
+    ],
+    "buyerBenefitTitle": "For Buyers",
+    "buyerBenefitPoints": [
+      "Discover consistent bulk lots with declared grades",
+      "Submit clear bids with pickup terms directly to FPOs",
+      "Follow structured order milestones from confirmation to delivery"
+    ],
+    "trustEyebrow": "Responsible AI & Data Transparency",
+    "trustTitle": "No Fake Numbers. Clear Assumptions. Grounded Guidance.",
+    "trustCards": [
+      {
+        "title": "Demo vs Live Separation",
+        "desc": "All figures in this phase are explicitly tagged DEMO DATA until Agmarknet, e-NAM, and verified partner APIs are connected."
+      },
+      {
+        "title": "Application-Logic Math",
+        "desc": "Net realization, freight estimates, and FPO payout shares are computed strictly by code—never guessed by an AI model."
+      },
+      {
+        "title": "Grounded AI Architecture",
+        "desc": "Future Gemini integration receives backend market facts as context and explains trade-offs without fabricating prices or guarantees."
+      }
+    ],
+    "faqTitle": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Are the market prices shown on MANDISETU live right now?",
+        "a": "No. In this frontend prototype phase, all prices, buyer profiles, and transactions are clearly labelled DEMO DATA. Live Agmarknet and e-NAM feeds will connect via the future Flask + Supabase backend."
+      },
+      {
+        "q": "Does the highest market price always give the highest profit?",
+        "a": "Not necessarily. Distant markets can have higher freight, unloading, and mandi charges. MANDISETU calculates Estimated Net Realization after deducting these expenses so you can weigh net value alongside payment terms."
+      },
+      {
+        "q": "What is Smart Collective Sauda?",
+        "a": "It enables multiple farmers through an FPO to combine compatible produce into one bulk lot, attract stronger buyer bids, and view a transparent member-wise contribution and payout breakdown."
+      },
+      {
+        "q": "Is voice recognition live in Krishi Mitra?",
+        "a": "Currently, microphone capture is a simulated prototype UI for demonstration. You can test Marathi, Hindi, and English queries via quick prompts or text input while backend STT/TTS is prepared."
+      }
+    ]
+  },
+  "common": {
+    "searchPlaceholder": "Search crop, market, variety...",
+    "all": "All",
+    "commodity": "Commodity",
+    "state": "State",
+    "district": "District",
+    "market": "Market",
+    "variety": "Variety",
+    "grade": "Grade",
+    "quantity": "Quantity",
+    "unit": "Unit",
+    "date": "Date",
+    "source": "Source",
+    "status": "Status",
+    "actions": "Actions",
+    "minPrice": "Min Price",
+    "maxPrice": "Max Price",
+    "modalPrice": "Modal Price",
+    "resetFilters": "Reset Filters",
+    "cardsView": "Cards",
+    "tableView": "Table",
+    "loading": "Loading sample market records...",
+    "noResults": "No matching records found",
+    "noResultsHint": "Try clearing one or more filters to view available demo data.",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "viewDetails": "View Details",
+    "learnMore": "Learn More",
+    "demoDisclaimer": "Prototype Notice: All figures, buyer listings, and transactions shown are DEMO DATA for demonstration only. No real money or live trades occur here."
+  },
+  "marketPage": {
+    "title": "Market Price Intelligence",
+    "subtitle": "Explore commodity rates across major agricultural markets with variety, grade, unit conversion, and historical trend previews.",
+    "trendTitle": "14-Day Sample Price Trend (DEMO DATA)",
+    "trendSubtitle": "Historical curve using sample records to illustrate directional momentum and volatility.",
+    "freshnessLabel": "Data Freshness & Source"
+  },
+  "comparePage": {
+    "title": "Smart Market Comparison Engine",
+    "subtitle": "Compare gross value, estimated transport, handling, and mandi deductions side-by-side using deterministic application logic.",
+    "pickupHub": "Pickup Location Cluster",
+    "customDistance": "Custom Distance Override (km, optional)",
+    "highestBadge": "Highest Est. Net Realization (Demo)",
+    "cautionNote": "Note: Highest estimated net realization is calculated from sample assumptions. Always consider buyer reliability, payment cycle, and transport availability before deciding.",
+    "breakdownTitle": "Calculation Breakdown & Assumptions",
+    "completenessLabel": "Sample Data Completeness",
+    "table": {
+      "market": "Market",
+      "marketPrice": "Market Price",
+      "grossValue": "Gross Value",
+      "transportCost": "Transport Cost",
+      "handlingCost": "Handling Cost",
+      "otherCosts": "Other Costs",
+      "netRealization": "Est. Net Realization"
+    }
+  },
+  "advisorPage": {
+    "title": "Smart Selling Advisor",
+    "subtitle": "Gemini-ready contextual recommendation assistant. Market figures are computed by deterministic backend logic and presented alongside advisory notes.",
+    "badge": "AI Suggestion Preview (Demo Logic • Future Gemini API)",
+    "inputPlaceholder": "Ask e.g. Where should I sell 20 quintals of onion near Pune?",
+    "askBtn": "Ask Advisor",
+    "suggestedTitle": "Suggested Questions",
+    "suggestedQuestions": [
+      "Where should I sell 20 quintals of onion near Pune?",
+      "Should I sell 15 quintals of soybean locally or pool with an FPO?",
+      "Compare Pune and Vashi APMC for 30 quintals of tomato",
+      "Where can I get better net returns for 25 quintals of pomegranate?"
+    ],
+    "verifiedContextLabel": "Grounded Sample Market Context",
+    "aiReasoningLabel": "Advisory Factors & Trade-offs",
+    "missingInfoLabel": "Information Needed for Higher Accuracy",
+    "collectiveTipLabel": "Individual vs Collective Selling Check",
+    "disclaimer": "AI recommendations are decision-support suggestions, not guaranteed prices. Future Gemini integration will strictly use verified database context and never invent prices."
+  },
+  "krishiMitra": {
+    "title": "Krishi Mitra Voice Assistant",
+    "subtitle": "Multilingual farmer guidance in Marathi, Hindi, and English. Designed for clear spoken and visual accessibility.",
+    "protoNotice": "Prototype Mode: Microphone listening is simulated in the browser without external speech-to-text APIs. Use the mic simulation button, sample voice prompts, or type below.",
+    "micIdle": "Tap to Simulate Voice Input",
+    "micListening": "Listening (Simulated Prototype)...",
+    "readAloud": "Read Aloud",
+    "stopReading": "Stop Audio",
+    "samplePromptsTitle": "Tap a Farmer Question",
+    "faqTitle": "Common Voice Queries"
+  },
+  "collectivePage": {
+    "title": "Smart Collective Sauda",
+    "subtitle": "Pool produce with fellow farmers through FPOs to attract bulk buyers and view transparent member-wise payout estimates.",
+    "createLotBtn": "Create Collective Lot",
+    "joinLotBtn": "Add Farmer Contribution",
+    "placeBidBtn": "Submit Buyer Bid (Demo)",
+    "acceptBidBtn": "Select Offer (FPO Manager)",
+    "stagesTitle": "Collective Sauda Progress Tracker",
+    "contributionsTitle": "Member-wise Contributions & Estimated Payouts",
+    "bidsTitle": "Buyer Bids Comparison",
+    "noBids": "No buyer bids submitted yet for this collective lot.",
+    "demoWarning": "Demo Simulation Only: Lot pooling, bids, and payout splits are simulated for prototype evaluation. No real payments are processed."
+  },
+  "buyersPage": {
+    "title": "Verified Buyer Connectivity",
+    "subtitle": "Discover bulk agri-buyers, inspect commodity & grade requirements, and send contact or bid requests transparently.",
+    "contactBtn": "Request Contact",
+    "bidBtn": "Invite / Submit Bid",
+    "verificationNote": "Transparency Rule: Sample profiles are labelled 'Demo Buyer' or 'Verification Pending'. Real KYC badges will appear only after live verification."
+  },
+  "ordersPage": {
+    "title": "Order & Transaction Tracking",
+    "subtitle": "Track every milestone from selling request to dispatch, delivery confirmation, and recorded demo settlement.",
+    "downloadReceipt": "Download Demo Receipt",
+    "advanceStep": "Advance Demo Stage"
+  },
+  "dashboard": {
+    "roleSwitcherTitle": "Demo Role Switcher (No Real Authentication)",
+    "farmerRole": "Farmer View",
+    "fpoRole": "FPO Coordinator View",
+    "buyerRole": "Buyer View",
+    "quickActions": "Quick Actions",
+    "readinessTitle": "Farmer Market Readiness Score",
+    "transportTitle": "Smart Transport Cost Estimator"
+  },
+  "knowledge": {
+    "title": "Farmer Knowledge Center",
+    "subtitle": "Simple, practical guides to help make confident selling decisions.",
+    "card1Title": "How to Compare Markets Properly",
+    "card1Summary": "Never look at modal price alone—check grade match, arrival volume, and distance.",
+    "card1Points": [
+      "Compare the exact same crop variety and grade across mandis.",
+      "Check daily arrival tonnes to gauge whether demand is steady.",
+      "Subtract freight and unloading charges before choosing a distant APMC."
+    ],
+    "card2Title": "Understanding Min, Max & Modal Prices",
+    "card2Summary": "Know why modal price matters more than the headline maximum rate.",
+    "card2Points": [
+      "Max price usually applies only to top-5% export-sorted lots.",
+      "Modal price represents the most common rate where bulk trades happen.",
+      "Min price reflects lower grade, high moisture, or damaged lots."
+    ],
+    "card3Title": "Calculating Net Realization",
+    "card3Summary": "True income = Gross Value minus transport, bagging, hammali, and mandi fees.",
+    "card3Points": [
+      "Small individual loads cost more per quintal to transport.",
+      "Include loading, unloading, weighing, and commission/mandi fees.",
+      "Always verify payment timeline alongside price per quintal."
+    ],
+    "card4Title": "How Collective Selling Works",
+    "card4Summary": "FPO pooling turns small 15-quintal harvests into 100+ quintal bulk lots.",
+    "card4Points": [
+      "Uniform grading across member farmers attracts direct institutional buyers.",
+      "Full truckloads lower transport cost per quintal significantly.",
+      "Every member sees exact weight share and transparent payout calculations."
+    ],
+    "card5Title": "Identifying Reliable Buyers",
+    "card5Summary": "Look for clear verification badges, written terms, and documented weighbridge slips.",
+    "card5Points": [
+      "Prefer buyers who confirm grade tolerance and payment timeline upfront.",
+      "Keep digital weighbridge slips and lot receipts at dispatch.",
+      "Check whether KYC verification is complete rather than trusting unverified claims."
+    ]
+  },
+  "dataCenter": {
+    "title": "Transparent Data Center",
+    "subtitle": "Every price, calculation, and suggestion on MANDISETU discloses its origin and status.",
+    "statusVerified": "Verified (Live Phase)",
+    "statusDemo": "DEMO DATA",
+    "statusEstimated": "Estimated Formula",
+    "statusAi": "AI Suggestion Preview"
+  },
+  "about": {
+    "title": "About MANDISETU & Agricultural Impact",
+    "subtitle": "Bridging market asymmetry for Indian farmers through transparent calculations, multilingual accessibility, and FPO collective strength.",
+    "roadmapTitle": "Future Technical Roadmap",
+    "roadmapItems": [
+      "Phase 1 (Current): Polished React + Vite frontend prototype with deterministic calculators, EN/MR/HI localization, and demo workflows.",
+      "Phase 2: Supabase PostgreSQL database & Supabase Auth for farmer, FPO, and KYC-verified buyer accounts.",
+      "Phase 3: Python Flask backend integrating live Agmarknet / e-NAM datasets, distance APIs, and grounded Gemini API advisory.",
+      "Phase 4: Live speech-to-text & text-to-speech integration for Krishi Mitra in regional dialects."
+    ]
+  },
+  "validation": {
+    "required": "This field is required.",
+    "positiveNumber": "Please enter a number greater than zero.",
+    "authNotice": "Demo Authentication Only — No real user accounts or passwords are stored in this prototype."
+  }
+}
